@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pankaj Study</title>
+
+  <!-- Typography & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= Header & Navigation ================= -->
+  <header>
+    <div class="wrap">
+      <nav class="nav" aria-label="Main">
+        <a class="logo" href="#home">
+          <i data-lucide="graduation-cap"></i>Pankaj Study
+        </a>
+        <button id="burger" aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+        <div class="links" id="links">
+          <a href="#home" data-n="home">Home</a>
+          <a href="#prompts" data-n="prompts">Study Prompts</a>
+          <a href="#workshop" data-n="workshop">Workshop</a>
+          <a href="#tools" data-n="tools">Tools</a>
+          <a href="#about" data-n="about">About</a>
+          <a class="btn" href="#community">Join Community</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= Main Content ================= -->
+  <main>
+    <!-- Home Page View -->
+    <div id="home-page">
+
+      <!-- Hero Section -->
+      <section id="home">
+        <div class="wrap hero">
+          <div>
+            <h1 aria-label="Study Smart. Not Boring." id="h1"></h1>
+            <p class="lead" data-t="heroLead"></p>
+            <div class="cta">
+              <a class="btn" href="#workshop"><i data-lucide="play-circle"></i>Watch Workshop</a>
+            </div>
+          </div>
+          <div class="photo">
+            <div class="blob" style="width:150px;height:150px;background:var(--pk);right:-30px;top:-20px"></div>
+            <div class="blob" style="width:110px;height:110px;background:var(--b);left:-30px;bottom:30px"></div>
+            <div class="frame" id="heroFrame"></div>
+            <span class="fl" style="background:var(--m);left:-14px;top:12%"><i data-lucide="book-open"></i></span>
+            <span class="fl" style="background:var(--pk);right:-10px;top:42%;animation-delay:-2s"><i data-lucide="brain"></i></span>
+            <span class="fl" style="background:var(--b);left:6%;bottom:-18px;animation-delay:-3s"><i data-lucide="star"></i></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Marquee Ribbon -->
+      <div class="band" aria-hidden="true">
+        <div id="mq"></div>
+      </div>
+
+      <!-- Why Pankaj Study (Story) -->
+      <section id="story">
+        <div class="wrap">
+          <h2 class="rv">Why <span class="hl dark-hl">Pankaj Study</span> exists</h2>
+          <p class="sub rv" data-t="storyLead"></p>
+          <div class="grid3">
+            <div class="clay rv">
+              <span class="ico"><i data-lucide="brain"></i></span>
+              <h3>Study smarter</h3>
+              <p>Use AI to break down tough ideas, build summaries and test yourself.</p>
+            </div>
+            <div class="clay rv" style="--d:1">
+              <span class="ico"><i data-lucide="lightbulb"></i></span>
+              <h3>Learn better</h3>
+              <p>Ask better questions and understand concepts instead of just memorising.</p>
+            </div>
+            <div class="clay rv" style="--d:2">
+              <span class="ico"><i data-lucide="clock"></i></span>
+              <h3>Get your time back</h3>
+              <p>Hand repetitive tasks to AI and spend your hours on what matters to you.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Study Prompts Gateway Section -->
+      <section id="study-prompts-cta" class="sec">
+        <div class="wrap">
+          <div class="sp-gateway clay rv">
+            <div>
+              <h2>Personalized <span class="hl">Study Prompts</span></h2>
+              <p class="sub">Choose your language, explanation depth, and AI teacher style to build a custom prompt tailored to how you learn best.</p>
+            </div>
+            <a class="btn" href="#prompts"><i data-lucide="sparkles"></i>Open Study Prompts</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workshop Section -->
+      <section id="workshop">
+        <div class="wrap">
+          <h2 class="rv" data-t="workshopTitle"></h2>
+          <p class="sub rv" data-t="workshopDesc"></p>
+          <div class="vid rv" id="vid"></div>
+        </div>
+      </section>
+
+      <!-- Tools Section -->
+      <section id="tools" class="sec">
+        <div class="wrap">
+          <h2 class="rv">Study <span class="hl">Tools</span></h2>
+          <p class="sub rv">Lightweight apps built to keep your study material organized and help you revise fast without burning through credits.</p>
+
+          <div class="tools-grid">
+            <!-- Slot 1: Study Self -->
+            <article class="clay tool-card tool-card--1 rv">
+              <div class="tool-card-top">
+                <span class="ico"><i data-lucide="folder-open"></i></span>
+                <span class="tool-badge live">Available Now</span>
+              </div>
+              <h3>Study Self</h3>
+              <p>Organize all your study material in one place — keep subjects, notes, PDFs, and daily tasks neatly structured.</p>
+              <div class="tool-actions">
+                <a class="btn" href="https://study-manager-sandy.vercel.app/" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="external-link"></i>Preview
+                </a>
+                <a class="btn v" href="https://drive.google.com/file/d/1WU_dIWe_lA5LjN0VEaJpzEKCpknSawaz/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="download"></i>Download APK
+                </a>
+              </div>
+            </article>
+
+            <!-- Slot 2: Flashcard Generator -->
+            <article class="clay tool-card tool-card--2 rv" style="--d:1">
+              <div class="tool-card-top">
+                <span class="ico"><i data-lucide="zap"></i></span>
+                <span class="tool-badge live">Available Now</span>
+              </div>
+              <h3>Flashcard Generator</h3>
+              <p>Turn chapters into crisp flashcards to revise fast and remember more — designed to stay lightweight and not consume much credits.</p>
+              <div class="tool-actions">
+                <a class="btn" href="https://echo-and-recall-cards.lovable.app/" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="external-link"></i>Preview
+                </a>
+                <a class="btn v" href="https://drive.google.com/file/d/1A5ckg-e-P9rk_nl4kvfcdRZr4TfPdUVH/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="download"></i>Download APK
+                </a>
+              </div>
+            </article>
+
+            <!-- Slot 3: Surprise Tool -->
+            <article class="clay tool-card tool-card--3 rv" style="--d:2">
+              <div class="tool-card-top">
+                <span class="ico"><i data-lucide="gift"></i></span>
+                <span class="tool-badge soon">Coming Soon</span>
+              </div>
+              <h3>Surprise Tool</h3>
+              <p>Something exciting is on the way! A new smart study helper is being built to save even more of your time.</p>
+              <div class="tool-actions">
+                <span class="tool-coming-pill">
+                  <i data-lucide="clock"></i>Coming Soon
+                </span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about">
+        <div class="wrap about">
+          <div class="photo">
+            <div class="blob" style="width:130px;height:130px;background:var(--y);left:-20px;top:-20px"></div>
+            <div class="frame" id="aboutFrame"></div>
+            <span class="fl" style="background:var(--l);right:-8px;bottom:14%"><i data-lucide="pencil"></i></span>
+            <span class="fl" style="background:var(--m);left:-10px;top:40%;animation-delay:-2s"><i data-lucide="rocket"></i></span>
+          </div>
+          <div>
+            <h2 style="font-size:clamp(2.2rem,5.5vw,4rem)" class="rv">Pankaj Kumar</h2>
+            <p class="sig rv">Student, AI Enthusiast and Creator of Pankaj Study</p>
+            <blockquote class="rv">
+              I’m a student who believes <mark>studying is important</mark>, but it shouldn’t consume your entire life. I started Pankaj Study to explore how <mark>AI can make learning faster</mark>, easier and more efficient. My goal is to help students use technology practically and <mark>get more time</mark> for the things that matter.
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Community Call to Action -->
+      <section id="community">
+        <div class="wrap">
+          <h2 class="rv">Let’s Learn, Grow &amp; Achieve Together.</h2>
+          <div class="soc">
+            <a class="btn" id="ig" target="_blank" rel="noopener noreferrer"><i data-lucide="instagram"></i>Instagram</a>
+            <a class="btn" id="em"><i data-lucide="mail"></i>Email me</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Study Prompts Internal Page View -->
+    <div id="prompts-page">
+      <section class="sp-section">
+        <div class="wrap">
+          <div class="sp-page-header">
+            <h1>Study Prompts</h1>
+            <p class="sub">Pick an AI study tool, personalize how your tutor teaches, and turn your course material into clear understanding.</p>
+          </div>
+
+          <!-- 3 Selectable Study Prompt Tool Cards -->
+          <div class="sp-tool-cards" id="sp-tool-cards" role="tablist" aria-label="AI Study Tools"></div>
+
+          <!-- Tool 1: PDF Explainer (Fully Implemented Prompt Generator) -->
+          <div class="sp-tool-panel" data-panel="pdf-explainer">
+            <div class="sp-workspace">
+              <div class="sp-tool-intro clay">
+                <div class="sp-tool-intro-ico"><i data-lucide="file-text"></i></div>
+                <div>
+                  <h2>PDF Explainer Prompt</h2>
+                  <p>Set your name, language, explanation depth, and teacher style to generate a custom master prompt. Copy it and paste it with your PDF into ChatGPT, Gemini, or Claude.</p>
+                </div>
+              </div>
+
+              <!-- Step 1: Reusable Personalization Settings -->
+              <div id="sp-personalization-mount"></div>
+
+              <!-- Optional Specific Focus / Topic Input -->
+              <div class="sp-focus-card clay">
+                <div class="pref-block" style="margin-top:0">
+                  <label class="pref-label" for="sp-extra-focus">Subject, Chapter, or Specific Focus (Optional)</label>
+                  <div class="pref-input-wrap sp-focus-wrap">
+                    <i data-lucide="target"></i>
+                    <input
+                      id="sp-extra-focus"
+                      type="text"
+                      maxlength="220"
+                      placeholder="e.g., Class 12 Physics - Current Electricity, focus on numericals and diagrams..."
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Generate Prompt CTA -->
+              <div class="sp-action-bar">
+                <button type="button" class="btn sp-gen-btn" id="sp-generate-btn">
+                  <i data-lucide="sparkles"></i>Generate Prompt
+                </button>
+              </div>
+
+              <!-- Generated Prompt Output Workspace -->
+              <div class="sp-result clay" id="sp-result" hidden>
+                <div class="sp-result-header">
+                  <div>
+                    <span class="sp-result-tag"><i data-lucide="wand-2"></i>Personalized AI Prompt</span>
+                    <h2>Your Ready-to-Use PDF Explainer Prompt</h2>
+                    <div class="sp-pref-pills" id="sp-result-chips"></div>
+                  </div>
+                  <div class="sp-result-actions">
+                    <button type="button" class="btn sp-copy-primary" id="sp-copy-btn">
+                      <i data-lucide="copy"></i><span>Copy Prompt</span>
+                    </button>
+                    <button type="button" class="sp-act-btn" id="sp-download-btn">
+                      <i data-lucide="download"></i>Download .txt
+                    </button>
+                    <button type="button" class="sp-act-btn" id="sp-regen-btn">
+                      <i data-lucide="refresh-cw"></i>Refresh
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sp-howto">
+                  <span><strong>1.</strong> Copy this prompt</span>
+                  <span><strong>2.</strong> Open ChatGPT, Gemini, or Claude &amp; attach your PDF</span>
+                  <span><strong>3.</strong> Paste &amp; send</span>
+                </div>
+
+                <pre class="sp-prompt-output" id="sp-prompt-output"></pre>
+                <p class="sp-prompt-count" id="sp-prompt-count"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tool 2: Notes Maker (Dynamic Personalization & PDF Customization) -->
+          <div class="sp-tool-panel" data-panel="notes-generator" hidden>
+            <div class="sp-workspace">
+              <div class="sp-tool-intro clay" style="background: var(--m);">
+                <div class="sp-tool-intro-ico"><i data-lucide="notebook-pen"></i></div>
+                <div>
+                  <h2>Notes Maker Prompt</h2>
+                  <p>Select your study level, learning goal, subject, notes format, PDF design, and optional study add-ons to build a dynamic AI prompt. Paste it with your chapter PDF or text into ChatGPT, Gemini, or Claude to generate PDF-ready revision notes.</p>
+                </div>
+              </div>
+
+              <!-- Shared Personalization Settings (Name, Language, Depth, Teacher Behaviour) -->
+              <div id="nm-personalization-mount"></div>
+
+              <!-- Notes Maker Personalization & PDF Customization Controls -->
+              <div id="nm-preferences-mount"></div>
+
+              <!-- Optional Chapter Focus & Chapter Text Input -->
+              <div class="sp-focus-card clay">
+                <div class="pref-block" style="margin-top:0">
+                  <label class="pref-label" for="nm-chapter-focus">Chapter Title or Specific Focus (Optional)</label>
+                  <div class="pref-input-wrap sp-focus-wrap">
+                    <i data-lucide="target"></i>
+                    <input
+                      id="nm-chapter-focus"
+                      type="text"
+                      maxlength="220"
+                      placeholder="e.g., Chapter 4: Chemical Bonding, focus on hybridization & VSEPR..."
+                    >
+                  </div>
+                </div>
+
+                <div class="pref-block">
+                  <label class="pref-label" for="nm-chapter-content">Paste Chapter Text (Optional — leave blank if uploading a PDF)</label>
+                  <div class="nm-textarea-wrap">
+                    <textarea
+                      id="nm-chapter-content"
+                      rows="4"
+                      maxlength="25000"
+                      placeholder="Optional: Paste your chapter text or lecture notes here, or leave blank and attach your PDF directly in ChatGPT / Gemini / Claude..."
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Generate Notes Prompt CTA -->
+              <div class="sp-action-bar">
+                <button type="button" class="btn sp-gen-btn" id="nm-generate-btn">
+                  <i data-lucide="sparkles"></i>Generate Notes Prompt
+                </button>
+              </div>
+
+              <!-- Generated Notes Prompt Output Workspace -->
+              <div class="sp-result clay" id="nm-result" hidden>
+                <div class="sp-result-header">
+                  <div>
+                    <span class="sp-result-tag"><i data-lucide="wand-2"></i>Personalized Notes Prompt</span>
+                    <h2>Your Ready-to-Use Notes Maker Prompt</h2>
+                    <div class="sp-pref-pills" id="nm-result-chips"></div>
+                  </div>
+                  <div class="sp-result-actions">
+                    <button type="button" class="btn sp-copy-primary" id="nm-copy-btn">
+                      <i data-lucide="copy"></i><span>Copy Prompt</span>
+                    </button>
+                    <button type="button" class="sp-act-btn" id="nm-download-btn">
+                      <i data-lucide="download"></i>Download .txt
+                    </button>
+                    <button type="button" class="sp-act-btn" id="nm-regen-btn">
+                      <i data-lucide="refresh-cw"></i>Refresh
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sp-howto">
+                  <span><strong>1.</strong> Copy this prompt</span>
+                  <span><strong>2.</strong> Open ChatGPT, Gemini, or Claude &amp; attach your PDF (or paste chapter text)</span>
+                  <span><strong>3.</strong> Paste, send &amp; export the notes as a PDF</span>
+                </div>
+
+                <pre class="sp-prompt-output" id="nm-prompt-output"></pre>
+                <p class="sp-prompt-count" id="nm-prompt-count"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tool 3: Quiz Generator -->
+          <div class="sp-tool-panel" data-panel="quiz-generator" hidden>
+            <div class="sp-workspace">
+              <div class="sp-tool-intro clay" style="background: var(--pk);">
+                <div class="sp-tool-intro-ico"><i data-lucide="clipboard-check"></i></div>
+                <div>
+                  <h2>Quiz Generator Prompt</h2>
+                  <p>Pick your difficulty level, number of questions, and language to generate an interactive quiz prompt. Paste it with your PDF or study text into ChatGPT, Gemini, or Claude.</p>
+                </div>
+              </div>
+
+              <!-- Quiz Personalization (Difficulty Level, Number of Questions, Language) -->
+              <div id="qg-preferences-mount"></div>
+
+              <!-- Optional Topic & Study Text Input -->
+              <div class="sp-focus-card clay">
+                <div class="pref-block" style="margin-top:0">
+                  <label class="pref-label" for="qg-topic">Topic or Chapter Focus (Optional)</label>
+                  <div class="pref-input-wrap sp-focus-wrap">
+                    <i data-lucide="target"></i>
+                    <input
+                      id="qg-topic"
+                      type="text"
+                      maxlength="220"
+                      placeholder="e.g., Photosynthesis, Chemical Bonding, French Revolution..."
+                    >
+                  </div>
+                </div>
+
+                <div class="pref-block">
+                  <label class="pref-label" for="qg-study-content">Paste Study Text (Optional — leave blank if uploading a PDF)</label>
+                  <div class="nm-textarea-wrap">
+                    <textarea
+                      id="qg-study-content"
+                      rows="4"
+                      maxlength="25000"
+                      placeholder="Optional: Paste your notes or chapter text here, or leave blank and attach your PDF directly in ChatGPT / Gemini / Claude..."
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Generate Quiz Prompt CTA -->
+              <div class="sp-action-bar">
+                <button type="button" class="btn sp-gen-btn" id="qg-generate-btn">
+                  <i data-lucide="sparkles"></i>Generate Quiz Prompt
+                </button>
+              </div>
+
+              <!-- Generated Quiz Prompt Output Workspace -->
+              <div class="sp-result clay" id="qg-result" hidden>
+                <div class="sp-result-header">
+                  <div>
+                    <span class="sp-result-tag"><i data-lucide="wand-2"></i>Personalized Quiz Prompt</span>
+                    <h2>Your Ready-to-Use Quiz Generator Prompt</h2>
+                    <div class="sp-pref-pills" id="qg-result-chips"></div>
+                  </div>
+                  <div class="sp-result-actions">
+                    <button type="button" class="btn sp-copy-primary" id="qg-copy-btn">
+                      <i data-lucide="copy"></i><span>Copy Prompt</span>
+                    </button>
+                    <button type="button" class="sp-act-btn" id="qg-download-btn">
+                      <i data-lucide="download"></i>Download .txt
+                    </button>
+                    <button type="button" class="sp-act-btn" id="qg-regen-btn">
+                      <i data-lucide="refresh-cw"></i>Refresh
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sp-howto">
+                  <span><strong>1.</strong> Copy this prompt</span>
+                  <span><strong>2.</strong> Open ChatGPT, Gemini, or Claude &amp; attach your PDF (or paste study text)</span>
+                  <span><strong>3.</strong> Paste, send &amp; take your quiz one question at a time</span>
+                </div>
+
+                <pre class="sp-prompt-output" id="qg-prompt-output"></pre>
+                <p class="sp-prompt-count" id="qg-prompt-count"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer>
+    <div class="wrap">
+      <div class="ft">
+        <div>
+          <a class="logo" href="#home" style="padding:0">
+            <i data-lucide="graduation-cap"></i>Pankaj Study
+          </a>
+          <p data-t="tagline"></p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="#home">Home</a>
+          <a href="#prompts">Study Prompts</a>
+          <a href="#workshop">Workshop</a>
+          <a href="#tools">Tools</a>
+          <a href="#about">About</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a id="fig" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a id="fem"></a>
+        </div>
+      </div>
+      <div class="cp">
+        © <span id="yr"></span> Pankaj Study. Made by Pankaj Kumar.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied!</div>
+
+  <!-- ================= Scripts ================= -->
+  <!-- 1. Site configuration (edit this to change content) -->
+  <script defer src="js/config.js"></script>
+  <!-- 2. Reusable student personalization engine -->
+  <script defer src="js/personalization.js"></script>
+  <!-- 3. Master AI prompt builder -->
+  <script defer src="js/prompt-engine.js"></script>
+  <!-- 4. Study Prompts page controller -->
+  <script defer src="js/study-prompts.js"></script>
+  <!-- 5. Main interactive logic -->
+  <script defer src="js/main.js"></script>
+</body>
+</html>
